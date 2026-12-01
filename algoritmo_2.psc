@@ -9,7 +9,7 @@ Algoritmo algoritmo_2
 	Mientras N > 2 Hacer
 		N = N - 2
 	Fin Mientras
-	// Toma la decicion que 
+	// Toma la decicion que si es igual a 2 escriba es par y sino es impar
 	Si N = 2 Entonces
 		Escribir " Es un numero par"
 	SiNo
