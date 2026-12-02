@@ -8,7 +8,6 @@ edad = hoy.year - nacimiento.year
 if (hoy.month, hoy.day) < (nacimiento.month, nacimiento.day):
     edad -= 1
 
-
 if edad >= 18:
     nota = float(input("Ingrese la nota del examen de conducir: "))
     if nota >= 15:
