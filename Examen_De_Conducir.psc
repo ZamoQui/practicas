@@ -4,14 +4,14 @@ Algoritmo Examen_De_Conducir
 	Definir edad Como Entero
 	Definir nota Como Real
 	
-	Escribir "Ingrese año de nacimiento (AAAA): "
+	Escribir "Ingrese aï¿½o de nacimiento (AAAA): "
 	Leer anioN
 	Escribir "Ingrese mes de nacimiento (MM): "
 	Leer mesN
 	Escribir "Ingrese dia de nacimiento(DD): "
 	Leer diaN
 	
-	Escribir "Ingrese año actual (AAAA): "
+	Escribir "Ingrese aï¿½o actual (AAAA): "
 	Leer anioA
 	Escribir "Ingrese mes de actual (MM): "
 	Leer mesA
@@ -28,7 +28,7 @@ Algoritmo Examen_De_Conducir
 				edad = edad - 1
 			FinSi
 		FinSi
-	Fin Si
+	FinSi
 	
 	si edad >= 18 Entonces
 		Escribir "Ingrese la nota de examen de conducir: "
