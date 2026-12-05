@@ -4,14 +4,14 @@ Algoritmo Examen_De_Conducir
 	Definir edad Como Entero
 	Definir nota Como Real
 	
-	Escribir "Ingrese a�o de nacimiento (AAAA): "
+	Escribir "Ingrese a?o de nacimiento (AAAA): "
 	Leer anioN
 	Escribir "Ingrese mes de nacimiento (MM): "
 	Leer mesN
 	Escribir "Ingrese dia de nacimiento(DD): "
 	Leer diaN
 	
-	Escribir "Ingrese a�o actual (AAAA): "
+	Escribir "Ingrese a?o actual (AAAA): "
 	Leer anioA
 	Escribir "Ingrese mes de actual (MM): "
 	Leer mesA
