@@ -48,3 +48,5 @@ Algoritmo Examen_De_Conducir
 	FinSi
 	
 FinAlgoritmo
+// prueba para el lunes que valla al trabajo 
+// veremos que pasa 
