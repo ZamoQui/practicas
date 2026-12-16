@@ -27,5 +27,4 @@ Algoritmo promedio
 	FinSi
 	
 	
-	
 FinAlgoritmo
